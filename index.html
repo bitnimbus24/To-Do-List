@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Little To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <p class="tagline">YOUR LITTLE PRODUCTIVITY SPACE ✨</p>
+            <h1>My To-Do List <span>♡</span></h1>
+            <p class="subtitle">Small steps, big achievements!</p>
+        </header>
+
+        <main>
+
+            <div class="task-input-box">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to do?"
+                >
+
+                <button id="addBtn">+ Add Task</button>
+
+            </div>
+
+            <div class="task-info">
+
+                <h3>My Tasks <span>🌷</span></h3>
+
+                <p id="taskCounter">0 tasks remaining</p>
+
+            </div>
+
+            <ul id="taskList">
+
+            </ul>
+
+            <div class="empty-message" id="emptyMessage">
+                <span>🌸</span>
+                <p>No tasks yet. Add something to get started!</p>
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
